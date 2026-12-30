@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>明太子之戀 全系列</title>
+<meta name="theme-color" content="#fbe7de">
+<link rel="icon" href="img/icon-portal.png">
+<link rel="apple-touch-icon" href="img/icon-portal.png">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; background: #fbe7de; font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif; color: #5a2e22; -webkit-tap-highlight-color: transparent; }
+  /* 整頁等比例放進螢幕，卡片位置才能對準背景圖的空白框 */
+  main { position: relative; width: min(100vw, 100vh * 756 / 1344); width: min(100vw, 100dvh * 756 / 1344); aspect-ratio: 756 / 1344; background: url(img/bg.webp) center / 100% 100%; container-type: size; }
+  h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* 標題已畫在背景上 */
+  ul { position: absolute; left: 11cqw; right: 11cqw; top: 35cqh; height: 45cqh; display: flex; flex-direction: column; justify-content: space-between; list-style: none; }
+  a { display: flex; align-items: center; gap: 4cqw; height: 13.4cqh; padding: 0 4cqw 0 2.5cqw; border-radius: 6cqw; background: rgba(255, 255, 255, .82); border: 2px solid #f4c3b8; box-shadow: 0 4px 12px rgba(150, 80, 60, .16); text-decoration: none; color: inherit; transition: transform .12s, box-shadow .12s; }
+  a:hover { transform: translateY(-2px); box-shadow: 0 7px 16px rgba(150, 80, 60, .22); }
+  a:active { transform: scale(.97); }
+  a:focus-visible { outline: 3px solid #e8705f; outline-offset: 2px; }
+  img { height: 11cqh; width: auto; flex: none; }
+  b { display: block; font-size: 5.6cqw; line-height: 1.4; white-space: nowrap; }
+  small { display: block; font-size: 3.9cqw; line-height: 1.5; color: #9a6a5c; }
+</style>
+</head>
+<body>
+<main>
+  <h1>明太子之戀 1・2・3 全系列</h1>
+  <ul>
+    <li><a href="https://claude1126111-dev.github.io/mentaiko-game/">
+      <img src="img/icon-1.png" alt="">
+      <span><b>明太子之戀 1</b><small>聖誕市集的明太子之戀</small></span>
+    </a></li>
+    <li><a href="https://claude1126111-dev.github.io/mentaiko2/">
+      <img src="img/icon-2.png" alt="">
+      <span><b>明太子之戀 2</b><small>生日早晨與惡婆婆</small></span>
+    </a></li>
+    <li><a href="https://claude1126111-dev.github.io/mentaiko3/">
+      <img src="img/icon-3.png" alt="">
+      <span><b>明太子之戀 3</b><small>把玲玲還來！</small></span>
+    </a></li>
+  </ul>
+</main>
+</body>
+</html>
