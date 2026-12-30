@@ -11,8 +11,6 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="明太子之戀">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<script>if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) document.documentElement.classList.add('standalone');</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; background: #fbe7de; font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif; color: #5a2e22; -webkit-tap-highlight-color: transparent; }
@@ -27,15 +25,6 @@
   img { height: 11cqh; width: auto; flex: none; }
   b { display: block; font-size: 5.6cqw; line-height: 1.4; white-space: nowrap; }
   small { display: block; font-size: 3.9cqw; line-height: 1.5; color: #9a6a5c; }
-  /* 從主畫面以 App 開啟：填滿整個 iPhone 螢幕 */
-  @media (max-aspect-ratio: 9/16) {
-    .standalone body { min-height: 100vh; display: block;
-      background: url(img/bg-top.webp) top / 100% auto no-repeat, url(img/bg-bottom.webp) bottom / 100% auto no-repeat, url(img/bg-mid.webp) top / 100% auto repeat-y; }
-    .standalone main { width: 100vw; height: 100vh; aspect-ratio: auto; background: none; }
-    .standalone ul { top: calc(100vw * 440 / 756); bottom: calc(100vw * 330 / 756); height: auto; justify-content: center; gap: 7cqw; }
-    .standalone a { height: 24cqw; }
-    .standalone a img { height: 20cqw; }
-  }
 </style>
 </head>
 <body>
